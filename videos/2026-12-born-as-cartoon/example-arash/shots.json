@@ -1,0 +1,141 @@
+{
+  "title": "اگه جای آرش کمانگیر به دنیا می‌اومدی؟",
+  "audio": "arash_vo.wav",
+  "tail": 1.5,
+  "sfx_dir": "audio",
+  "music": {"file": "audio/music_sagas.mp3", "offset": 9, "gain_db": -16, "duck_db": -12, "fade_out": 4,
+            "levels": [[0, 0], [10, 1], [18, 0], [19.6, -7], [29.8, -7], [31.5, -4], [35, -1], [39.6, 1], [52, 0], [59.8, 2], [64.6, 1], [69, 0], [76.4, 1], [81.4, -3], [84, -6], [91, -9]]},
+  "cast": {
+    "arash": {"name": "آرش", "rig": "adult", "look": {"tunic": "#2F6FB3", "cape": "#D7332B", "beard": "short", "head": "band", "hair": "#3B2A1E"}},
+    "baby": {"name": "آرشِ نوزاد", "rig": "baby"},
+    "afrasiab": {"name": "افراسیاب", "rig": "adult", "look": {"tunic": "#3A3A3A", "cape": "#6B1E1E", "beard": "pointed", "head": "crown", "hair": "#1E1A18"}},
+    "manuchehr": {"name": "منوچهر", "rig": "adult", "look": {"tunic": "#E2C044", "cape": "#6B4C9A", "beard": "full", "head": "crown", "hair": "#8A8A8A"}},
+    "soldier": {"name": "سرباز تورانی", "rig": "adult", "look": {"tunic": "#8E2C2C", "beard": "short", "head": "helmet", "hair": "#2A2020"}},
+    "iranian": {"name": "سرباز ایرانی", "rig": "adult", "look": {"tunic": "#2A6F97", "beard": "short", "head": "helmet", "hair": "#3B2A1E"}}
+  },
+  "shots": [
+    {"t": 0.0, "type": "scene", "set": "mountains", "push": [1.0, 1.1], "focus": [900, 500],
+     "actors": [{"who": "arash", "x": 820, "y": 1010, "s": 1.25, "pose": "bow", "act": "draw", "draw_at": 0.4, "draw_dur": 2.2, "expr": "angry"}],
+     "sfx": [["sfx_whoosh_hall", 0.2, -16]]},
+
+    {"t": 3.2, "type": "map", "fly_at": 0.3, "fly": 2.2, "sfx": [["sfx_whoosh_close", 0.3, -12], ["sfx_boom_far", 2.5, -15]]},
+
+    {"t": 6.5, "type": "impact", "shake": [0, 18],
+     "actors": [{"who": "arash", "x": 760, "y": 1080, "s": 1.2, "act": "jump"}],
+     "props": [{"kind": "army", "who": "soldier", "x": 1250, "y": 1000, "rows": 2, "n": 5, "s": 0.55, "dx": 150, "march": 160, "act": "walk"}],
+     "sfx": [["sfx_boom_sweep", 0, -11]]},
+
+    {"t": 10.2, "type": "scene", "set": "palace", "push": [1.0, 1.06],
+     "props_back": [{"kind": "rays", "x": 960, "y": 420, "alpha": [0.1, 0.45, 0, 1.2]}],
+     "actors": [{"who": "arash", "x": 960, "y": 900, "s": 1.0, "act": "wave", "expr": "smile"}],
+     "props": [{"kind": "army", "who": "iranian", "x": 170, "y": 1090, "rows": 1, "n": 14, "s": 0.5, "dx": 135, "act": "jump", "expr": "smile"}]},
+
+    {"t": 13.16, "type": "closeup", "set": "mountains", "actor": {"who": "arash", "expr": "shock", "s": 2.2, "act": "idle"}},
+
+    {"t": 15.8, "type": "closeup", "set": "camp", "actor": {"who": "arash", "expr": "smug", "s": 2.2, "act": "idle"},
+     "props": [{"kind": "sword_swipe", "at": 0.15}], "sfx": [["sfx_whoosh_close", 0.1, -6]]},
+
+    {"t": 17.74, "type": "object", "set": "sky", "sfx": [["sfx_whoosh_hall", 0, -14]]},
+
+    {"t": 19.76, "type": "scene", "set": "room", "push": [1.0, 1.1], "focus": [960, 700],
+     "props_back": [{"kind": "cradle", "x": 960, "y": 960, "s": 1.1}],
+     "actors": [{"who": "baby", "x": 960, "y": 990, "s": 0.85, "expr": "grumpy"}],
+     "props": [{"kind": "cradle_front", "x": 960, "y": 960, "s": 1.1}]},
+
+    {"t": 22.78, "type": "scene", "set": "room", "push": [1.0, 1.05],
+     "actors": [{"who": "baby", "x": 820, "y": 1000, "s": 0.8, "expr": "shock", "wiggle": 1.6}],
+     "props": [{"kind": "big_bow", "x": 1080, "y": 1000, "s": 1.5, "fall_at": 1.2, "dir": 1}],
+     "sfx": [["sfx_boom_far", 1.75, -16]]},
+
+    {"t": 25.5, "type": "closeup", "set": "room", "actor": {"who": "baby", "expr": "happy", "s": 1.6, "heart": [0, 1, 0.5, 1.2]}},
+
+    {"t": 28.62, "type": "closeup", "set": "room", "push": [1.15, 1.45], "focus": [960, 860],
+     "actor": {"who": "baby", "expr": "happy", "s": 1.6, "heart": 1.2},
+     "props": [{"kind": "heart", "x": 960, "y": 900, "r": [20, 70, 0.1, 0.6]}, {"kind": "sparkles", "at": [[820, 760], [1110, 790], [900, 1010], [1060, 980]], "r": 22}]},
+
+    {"t": 30.0, "type": "grow", "set": "room", "morph": 1.4,
+     "sfx": [["sfx_whoosh_hall", 0, -10]]},
+
+    {"t": 31.58, "type": "scene", "set": "room", "push": [1.0, 1.12], "focus": [960, 800],
+     "props_back": [{"kind": "cradle", "x": 960, "y": 960, "s": 1.1, "rock": 0.5}], "props": [{"kind": "cradle_front", "x": 960, "y": 960, "s": 1.1, "rock": 0.5}]},
+
+    {"t": 35.22, "type": "scene", "set": "camp", "push": [1.0, 1.05],
+     "actors": [{"who": "arash", "x": 620, "y": 1010, "s": 1.15, "pose": "bow", "act": "draw", "draw_at": 0.1, "draw_dur": 0.9, "expr": "angry"}],
+     "props": [{"kind": "arrow", "from": [900, 560], "to": [2300, 420], "fly": 0.8, "at": 1.1, "arc": 40},
+               {"kind": "army", "who": "iranian", "x": 1150, "y": 1080, "rows": 1, "n": 6, "s": 0.5, "dx": 130, "act": "jump", "expr": "smile"}],
+     "sfx": [["sfx_whoosh_close", 1.1, -8]]},
+
+    {"t": 37.9, "type": "scene", "set": "camp", "tint": ["#1A2340", 0.28], "push": [1.0, 1.05],
+     "actors": [{"who": "manuchehr", "x": 960, "y": 1000, "s": 1.05, "act": "slump", "pose": "sad", "expr": "sad"}],
+     "props": [{"kind": "army", "who": "iranian", "x": 120, "y": 1080, "rows": 1, "n": 15, "s": 0.45, "dx": 130, "act": "slump", "expr": "sad"}]},
+
+    {"t": 39.66, "type": "scene", "set": "camp", "push": [1.0, 1.06],
+     "actors": [{"who": "afrasiab", "x": 1300, "y": 1010, "s": 1.1, "act": "walk", "to": [1050, 1010], "move_dur": 2.6, "flip": true, "expr": "smug"}],
+     "props_back": [{"kind": "army", "who": "soldier", "x": 1500, "y": 900, "rows": 3, "n": 8, "s": 0.42, "dx": 120, "dy": 70, "flip": true, "march": -110, "act": "walk"}],
+     "props": [{"kind": "dust", "y": 1000}],
+     "sfx": [["sfx_horses", 0, -8], ["sfx_drumroll", 0.2, -16]]},
+
+    {"t": 43.08, "type": "scene", "set": "palace", "push": [1.0, 1.05],
+     "actors": [{"who": "manuchehr", "x": 640, "y": 1010, "s": 1.05, "act": "slump", "pose": "sad", "expr": "sad"},
+                {"who": "afrasiab", "x": 1300, "y": 1010, "s": 1.1, "act": "idle", "pose": "hips", "flip": true, "expr": "smug"}]},
+
+    {"t": 46.3, "type": "scene", "set": "palace", "push": [1.0, 1.1], "focus": [1200, 500],
+     "actors": [{"who": "manuchehr", "x": 560, "y": 1010, "s": 1.0, "act": "slump", "pose": "sad", "expr": "sad"},
+                {"who": "afrasiab", "x": 1260, "y": 1010, "s": 1.1, "act": "idle", "pose": "point_up", "flip": true, "expr": "grin"}],
+     "props": [{"kind": "arrow", "from": [1050, 430], "to": [1050, 120], "glow": true, "w": 0.9}]},
+
+    {"t": 49.88, "type": "map", "fly_at": 0.15, "fly": 1.5, "to": [1000, 430], "push": [1.05, 1.12]},
+
+    {"t": 52.54, "type": "closeup", "set": "camp", "actor": {"who": "afrasiab", "expr": "grin", "s": 2.2, "act": "laugh"},
+     "sfx": [["sfx_laugh", 0.1, -4]]},
+
+    {"t": 55.76, "type": "scene", "set": "camp", "push": [1.0, 1.06],
+     "props_back": [{"kind": "army", "who": "iranian", "x": 160, "y": 900, "rows": 1, "n": 13, "s": 0.55, "dx": 135, "act": "idle", "expr": "sad"}],
+     "actors": [{"who": "arash", "x": 960, "y": 900, "s": 0.55, "to": [960, 1040], "move_at": 0.2, "move_dur": 1.0, "act": "walk"}]},
+
+    {"t": 56.8, "type": "scene", "set": "camp", "push": [1.0, 1.04],
+     "actors": [{"who": "arash", "x": 960, "y": 1030, "s": 1.15, "act": "wave", "expr": "angry"}]},
+
+    {"t": 57.88, "type": "scene", "set": "peak", "push": [1.0, 1.05],
+     "actors": [{"who": "arash", "x": 640, "y": 1060, "s": 0.55, "to": [960, 760], "move_dur": 1.9, "act": "walk"}],
+     "sfx": [["sfx_whoosh_hall", 0, -16]]},
+
+    {"t": 59.84, "type": "scene", "set": "peak", "push": [1.0, 1.14], "focus": [960, 420],
+     "actors": [{"who": "arash", "x": 900, "y": 1150, "s": 1.6, "pose": "bow", "act": "draw", "draw_at": 0.1, "draw_dur": 1.7, "expr": "angry"}]},
+
+    {"t": 61.78, "type": "scene", "set": "peak", "push": [1.1, 1.3], "focus": [900, 620],
+     "actors": [{"who": "arash", "x": 900, "y": 1150, "s": 1.6, "pose": "bow", "act": "draw", "draw_at": -5, "expr": "angry", "heart": [0, 1.3, 0.3, 1.6]}]},
+
+    {"t": 64.6, "type": "impact", "colors": ["#FFD166", "#D7332B"], "burst": false, "shake": [0, 10],
+     "actors": [{"who": "arash", "x": 820, "y": 1100, "s": 1.3, "pose": "bow", "act": "draw", "draw_at": -5}],
+     "props": [{"kind": "energy", "from": [820, 650], "to": [1180, 525], "n": 90, "speed": 0.9}],
+     "sfx": [["sfx_boom_sweep", 0, -11], ["sfx_drumroll", 0.3, -20]]},
+
+    {"t": 67.86, "type": "scene", "set": "sky", "push": [1.0, 1.0], "shake": [0, 16],
+     "props": [{"kind": "arrow", "from": [-200, 800], "to": [2200, 250], "fly": 1.2, "arc": 120, "w": 1.3}],
+     "sfx": [["sfx_boom_sweep", 0, -3], ["sfx_whoosh_hall", 0.1, -6]]},
+
+    {"t": 69.2, "type": "scene", "set": "river", "push": [1.0, 1.06], "shake": [3.4, 12],
+     "props": [{"kind": "arrow", "from": [-150, 200], "to": [1470, 600], "fly": 3.4, "arc": 160}],
+     "sfx": [["sfx_whoosh_hall", 0.4, -10], ["sfx_boom_far", 3.4, -6]]},
+
+    {"t": 73.28, "type": "map", "fly_at": 0.0, "fly": 0.9, "glow": [0, 1, 1.2, 1.0]},
+
+    {"t": 76.4, "type": "scene", "set": "camp", "push": [1.0, 1.05],
+     "props": [{"kind": "army", "who": "iranian", "x": 100, "y": 950, "rows": 2, "n": 13, "s": 0.6, "dx": 145, "dy": 110, "act": "jump", "expr": "smile"}]},
+
+    {"t": 78.0, "type": "closeup", "set": "camp", "actor": {"who": "afrasiab", "expr": "angry", "s": 2.2, "act": "shake"}},
+
+    {"t": 79.9, "type": "scene", "set": "peak", "push": [1.0, 1.08], "focus": [960, 600],
+     "props_back": [{"kind": "rays", "x": 960, "y": 520, "alpha": [0.15, 0.55, 0, 1.0]}],
+     "actors": [{"who": "arash", "x": 960, "y": 780, "s": 0.75, "act": "idle", "heart": 0.8, "expr": "smile"}]},
+
+    {"t": 81.6, "type": "scene", "set": "peak", "push": [1.08, 1.12], "focus": [960, 600],
+     "props_back": [{"kind": "rays", "x": 960, "y": 520, "alpha": [0.55, 0.0, 0.5, 2.0]}],
+     "actors": [{"who": "arash", "x": 960, "y": 780, "s": 0.75, "act": "idle", "heart": 0.8, "expr": "smile", "fade": [0.4, 2.0]}],
+     "props": [{"kind": "bow_on_snow", "x": 1010, "y": 640}]},
+
+    {"t": 84.16, "type": "scene", "set": "sunrise", "push": [1.0, 1.1], "focus": [960, 700], "fade_out": [5.2, 1.6],
+     "props": [{"kind": "bow_on_snow", "x": 960, "y": 520}]}
+  ]
+}
