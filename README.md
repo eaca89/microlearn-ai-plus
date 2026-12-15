@@ -9,6 +9,7 @@
 ## ویدیوها (ساخت با هوش مصنوعی)
 | ویدیو | پوشه |
 |---|---|
+| ایجنت هوش مصنوعی از صفر: نقشهٔ کامل + فهرست اصطلاح‌ها | [videos/2026-12-ai-agent-map](videos/2026-12-ai-agent-map) |
 | برنامه‌نویسی در عصر AI: نقشهٔ راه (PDF) | [videos/2026-12-python-are-va-na](videos/2026-12-python-are-va-na) |
 | وایب‌کدینگ: قالب PRD فارسی + پرامپت | [videos/2026-12-vibe-coding-prd](videos/2026-12-vibe-coding-prd) |
 | ساخت اپلیکیشن اندروید با هوش مصنوعی، بدون یک خط کد: دفترچه اقساط | [videos/2026-12-installment-app](videos/2026-12-installment-app) |
